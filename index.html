@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0909">
+  <meta name="description" content="Discover After Dark, the debut fragrance and clothing collection by Tempest Styles. A love letter to women, from the Bronx.">
+  <title>Tempest Styles — After Dark</title>
+  <link rel="icon" href="assets/ts.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/campaign.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="store.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="7.7"/><path d="M16.5 16.5 22 22"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21S2 14.5 2 8.3C2 2.2 9.2 1 12 6.1 14.8 1 22 2.2 22 8.3 22 14.5 12 21 12 21Z"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4.2 7.8h15.6l1.3 13.6H2.9zM8.4 9V5.9a3.6 3.6 0 0 1 7.2 0V9"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5 20 12 7 19.5Z" stroke="none" fill="currentColor"/></symbol>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="header">
+    <div class="mobile-tools">
+      <button class="icon-btn" aria-label="Open menu" data-panel="menu"><svg><use href="#menu"/></svg></button>
+      <button class="icon-btn" aria-label="Search" data-panel="search"><svg><use href="#search"/></svg></button>
+    </div>
+    <a class="logo" href="#home" aria-label="Tempest Styles home">Tempest Styles</a>
+    <nav class="primary" aria-label="Main navigation">
+      <a href="#fragrance">Fragrance</a><a href="#clothing">Clothing</a><a href="#boutique">Boutique</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn wide-search" aria-label="Search" data-panel="search"><svg><use href="#search"/></svg></button>
+      <button class="icon-btn" aria-label="Wishlist" data-panel="wishlist"><svg><use href="#heart"/></svg><span class="save-indicator" hidden></span></button>
+      <button class="icon-btn" aria-label="Shopping bag" data-panel="bag"><svg><use href="#bag"/></svg></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="home">
+      <section class="hero" aria-label="Featured collection" aria-roledescription="carousel">
+        <div class="scenes">
+          <img class="scene current" src="assets/campaign.jpg" alt="A woman in black satin and gold hoops against burgundy velvet" fetchpriority="high" width="1881" height="836">
+          <img class="scene" src="assets/rose.jpg" alt="Velvet Rose perfume beside a deep red rose" fetchpriority="low" width="1881" height="836" aria-hidden="true">
+          <img class="scene" src="assets/muse.jpg" alt="The Muse blazer in rich oxblood" fetchpriority="low" width="1881" height="836" aria-hidden="true">
+        </div>
+        <div class="campaign" aria-live="polite" aria-atomic="true">
+          <p class="eyebrow" id="kicker">The debut collection</p>
+          <h1 id="title">After <em>Dark</em></h1>
+          <p id="subtitle">A love letter to women, from the Bronx.</p>
+          <a class="cta" id="discover" href="#collection">Explore the collection</a>
+        </div>
+        <div class="hero-baseline">
+          <div class="pagination" role="group" aria-label="Select a campaign">
+            <button aria-label="After Dark collection" aria-pressed="true" data-slide="0"></button>
+            <button aria-label="Velvet Rose fragrance" aria-pressed="false" data-slide="1"></button>
+            <button aria-label="The Muse blazer" aria-pressed="false" data-slide="2"></button>
+          </div>
+          <a href="https://www.youtube.com/watch?v=IWYS8ykm5eM" target="_blank" rel="noopener noreferrer" class="listen" aria-label="Listen to Tempest on YouTube in a new tab">
+            <span class="play-circle"><svg><use href="#play"/></svg></span>Listen to Tempest
+          </a>
+        </div>
+      </section>
+      <section class="departments" aria-label="Collections">
+        <a href="#fragrance" class="category">
+          <img src="assets/fragrance-1.jpg" alt="Black perfume bottle and red rose petals" width="642" height="806">
+          <div><h2>Fragrance</h2><span>Discover</span></div>
+        </a>
+        <a href="#clothing" class="category">
+          <img src="assets/clothing-1.jpg" alt="Low-back black satin slip dress" width="642" height="806">
+          <div><h2>Clothing</h2><span>Discover</span></div>
+        </a>
+        <a href="#boutique" class="category">
+          <img src="assets/boutique.jpg" alt="Gold chain on quilted black leather" width="880" height="1100">
+          <div><h2>Boutique</h2><span>Coming soon</span></div>
+        </a>
+      </section>
+    </div>
+    <section id="catalog" hidden aria-labelledby="catalog-title">
+      <div class="catalog-intro">
+        <p class="eyebrow">After Dark</p>
+        <h1 id="catalog-title"></h1>
+        <nav aria-label="Filter the collection" class="filters">
+          <a href="#collection">View all</a><a href="#fragrance">Fragrance</a><a href="#clothing">Clothing</a><a href="#boutique">Boutique</a>
+        </nav>
+      </div>
+      <div class="grid" id="products"></div>
+      <p class="preview-note">Collection preview &nbsp;·&nbsp; Shopping opens soon</p>
+    </section>
+    <section id="boutique" hidden aria-labelledby="boutique-title">
+      <div class="boutique-copy">
+        <p class="eyebrow">Coming soon</p>
+        <h1 id="boutique-title">Boutique</h1>
+        <p>We’re putting the finishing touches on a selection of bags, jewelry and accessories.</p>
+        <a class="cta" href="#collection">Explore the collection</a>
+      </div>
+      <img src="assets/boutique.jpg" alt="A chunky gold chain against soft quilted black leather" width="880" height="1100">
+    </section>
+  </main>
+  <footer>
+    <div class="footer-top">
+      <div><a class="logo" href="#home">Tempest Styles</a><p>For women who love women.</p></div>
+      <nav aria-label="Footer"><a href="#fragrance">Fragrance</a><a href="#clothing">Clothing</a><a href="#boutique">Boutique</a></nav>
+    </div>
+    <div class="credits"><span>© 2026 Tempest Styles</span><span>The Bronx, New York</span></div>
+  </footer>
+  <dialog id="drawer" aria-labelledby="panel-heading">
+    <div class="panel-header"><h2 id="panel-heading"></h2><button class="icon-btn" aria-label="Close panel" data-close><svg><use href="#close"/></svg></button></div>
+    <div id="panel-body"></div>
+  </dialog>
+  <dialog id="detail" aria-labelledby="piece-title"></dialog>
+  <div id="announcement" class="sr" role="status"></div>
+</body>
+</html>
