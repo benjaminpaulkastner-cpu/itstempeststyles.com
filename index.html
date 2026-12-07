@@ -28,7 +28,7 @@
     </div>
     <a class="logo" href="#home" aria-label="Tempest Styles home">Tempest Styles</a>
     <nav class="primary" aria-label="Main navigation">
-      <a href="#fragrance">Fragrance</a><a href="#clothing">Clothing</a><a href="#boutique">Boutique</a>
+      <a href="#fragrance">Fragrance</a><a href="#clothing">Clothing</a><a href="#boutique">Boutique</a><a href="#membership">Membership</a>
     </nav>
     <div class="tools">
       <button class="icon-btn wide-search" aria-label="Search" data-panel="search"><svg><use href="#search"/></svg></button>
@@ -75,6 +75,77 @@
           <div><h2>Boutique</h2><span>Coming soon</span></div>
         </a>
       </section>
+      <section id="membership-section" class="membership" aria-labelledby="membership-title" tabindex="-1">
+        <div class="membership-head">
+          <p class="eyebrow">Private Circle</p>
+          <h2 id="membership-title">The After Dark <em>Membership</em></h2>
+          <p class="membership-lead">Step inside Tempest Styles before the doors open to all. Members receive access to limited-edition exclusives, private releases, and potential discounts across fragrance, clothing, and upcoming boutique pieces.</p>
+        </div>
+        <div class="membership-tiers" role="group" aria-label="Membership tiers">
+          <article class="tier-card" data-tier-card="insider">
+            <div class="tier-top">
+              <span class="tier-tag">Tier I · Complimentary</span>
+              <h3>Velvet Insider</h3>
+              <p class="tier-savings">Potential 15% member discount</p>
+            </div>
+            <ul class="tier-perks">
+              <li>Potential 15% savings on debut fragrances &amp; apparel at launch</li>
+              <li>48-hour private early access to seasonal drops &amp; restocks</li>
+              <li>Complimentary scent discovery vials with qualifying releases</li>
+            </ul>
+            <button type="button" class="tier-select" data-select-tier="insider" aria-pressed="true">Select Velvet Insider</button>
+          </article>
+          <article class="tier-card featured" data-tier-card="muse">
+            <div class="tier-top">
+              <span class="tier-tag">Tier II · Priority Circle</span>
+              <h3>Muse Reserve</h3>
+              <p class="tier-savings">Potential up to 25% member discount</p>
+            </div>
+            <ul class="tier-perks">
+              <li>Potential 20%–25% savings on select fragrances, tailoring &amp; boutique pieces</li>
+              <li>Access to numbered collector editions &amp; members-only colorways</li>
+              <li>Complimentary bottle engraving &amp; Bronx studio salon invitations</li>
+            </ul>
+            <button type="button" class="tier-select" data-select-tier="muse" aria-pressed="false">Select Muse Reserve</button>
+          </article>
+        </div>
+        <div class="exclusives">
+          <div class="exclusives-header">
+            <p class="eyebrow">Members Only</p>
+            <h3>Exclusive Releases &amp; Member Savings</h3>
+          </div>
+          <div class="exclusives-grid">
+            <article class="exclusive-card">
+              <div class="exclusive-photo"><img src="assets/rose.jpg" alt="Velvet Rose Private Reserve collector flacon beside a deep red rose" width="1881" height="836"></div>
+              <div class="exclusive-body">
+                <span class="exclusive-badge">Numbered Edition</span>
+                <h4>Velvet Rose — Private Reserve</h4>
+                <p>Intense extrait concentration in a numbered obsidian bottle with engraved gold collar.</p>
+                <p class="exclusive-perk">Member privilege · Up to 20% potential launch discount</p>
+              </div>
+            </article>
+            <article class="exclusive-card">
+              <div class="exclusive-photo"><img src="assets/muse.jpg" alt="The Muse Atelier Edit oxblood tailored blazer" width="1881" height="836"></div>
+              <div class="exclusive-body">
+                <span class="exclusive-badge">Private Colorway</span>
+                <h4>The Muse — Atelier Edit</h4>
+                <p>Limited wool-silk tailoring finished with custom crimson satin lining, reserved for the Circle.</p>
+                <p class="exclusive-perk">Member privilege · Up to 25% potential launch discount</p>
+              </div>
+            </article>
+            <article class="exclusive-card">
+              <div class="exclusive-photo"><img src="assets/boutique.jpg" alt="Boutique Chain First Edition quilted leather bag with gold chain" width="880" height="1100"></div>
+              <div class="exclusive-body">
+                <span class="exclusive-badge">Early Vault Access</span>
+                <h4>Boutique Chain — First Edition</h4>
+                <p>First look at our inaugural quilted leather and heavy gold hardware capsule prior to public release.</p>
+                <p class="exclusive-perk">Member privilege · Potential 15%–20% early-bird savings</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="membership-join" id="membership-box"></div>
+      </section>
     </div>
     <section id="catalog" hidden aria-labelledby="catalog-title">
       <div class="catalog-intro">
@@ -100,7 +171,7 @@
   <footer>
     <div class="footer-top">
       <div><a class="logo" href="#home">Tempest Styles</a><p>For women who love women.</p></div>
-      <nav aria-label="Footer"><a href="#fragrance">Fragrance</a><a href="#clothing">Clothing</a><a href="#boutique">Boutique</a></nav>
+      <nav aria-label="Footer"><a href="#fragrance">Fragrance</a><a href="#clothing">Clothing</a><a href="#boutique">Boutique</a><a href="#membership">Membership</a></nav>
     </div>
     <div class="credits"><span>© 2026 Tempest Styles</span><span>The Bronx, New York</span></div>
   </footer>
